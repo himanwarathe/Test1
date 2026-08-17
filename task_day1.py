@@ -19,9 +19,9 @@ def view_tasks():
 
     for index, task in enumerate(tasks, start=1):
         if task["completed"]:
-            status = "✅ Completed"
+            status = "Completed"
         else:
-            status = "❌ Pending"
+            status = "Pending"
 
         print(f"{index}. {task['task']} - {status}")
 
@@ -64,7 +64,7 @@ while True:
         complete_task()
 
     elif choice == "4":
-        print("Goodbye! Have a productive day 🚀")
+        print("Goodbye! Have a productive day")
         break
 
     else:
